@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: git-intelli
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
